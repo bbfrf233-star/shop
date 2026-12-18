@@ -15,7 +15,17 @@
         <button id="btn-create">Добавить товар</button>
     </header>
 
-    <div id="login-box">
+    <div id="login-box" style="display: none;">
+        <h2>Вход</h2>
+        <form id="login-form">
+            <input type="text" id="login-user" placeholder="Логин">
+            <input type="password" id="login-pass" placeholder="Пароль">
+            <button type="submit">Войти</button>
+        </form>
+        <p id="login-err"></p>
+    </div>
+
+    <div id="create-box" style="display: none;">
         <h2>Новый товар</h2>
         <form id="create-form">
             <div>
@@ -32,14 +42,6 @@
             </div>
             <button type="submit" id="btn-submit-prod">Создать</button>
         </form>
-    </div>
-    <h2>Вход</h2>
-    <form id="login-form">
-        <input type="text" id="login-user" placeholder="Логин">
-        <input type="password" id="login-pass" placeholder="Пароль">
-        <button type="submit">Войти</button>
-    </form>
-    <p id="login-err"></p>
     </div>
 
     <input type="text" id="search" placeholder="Поиск товаров">

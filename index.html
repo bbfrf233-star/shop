@@ -1,15 +1,46 @@
 <!DOCTYPE html>
 <html lang="ru">
+
 <head>
     <meta charset="UTF-8">
     <title>Магазин</title>
 </head>
+
 <body>
     <header>
         <h1>Интернет-магазин</h1>
+        <div id="auth-box"></div>
         <button id="btn-all">Все товары</button>
         <button id="btn-fav">Избранное (<span id="fav-count">0</span>)</button>
+        <button id="btn-create">Добавить товар</button>
     </header>
+
+    <div id="login-box">
+        <h2>Новый товар</h2>
+        <form id="create-form">
+            <div>
+                <input type="text" id="prod-title" placeholder="Название (3-60 символов)">
+                <p id="err-title"></p>
+            </div>
+            <div>
+                <input type="number" step="any" id="prod-price" placeholder="Цена (больше 0)">
+                <p id="err-price"></p>
+            </div>
+            <div>
+                <textarea id="prod-desc" placeholder="Описание (от 20 символов)"></textarea>
+                <p id="err-desc"></p>
+            </div>
+            <button type="submit" id="btn-submit-prod">Создать</button>
+        </form>
+    </div>
+    <h2>Вход</h2>
+    <form id="login-form">
+        <input type="text" id="login-user" placeholder="Логин">
+        <input type="password" id="login-pass" placeholder="Пароль">
+        <button type="submit">Войти</button>
+    </form>
+    <p id="login-err"></p>
+    </div>
 
     <input type="text" id="search" placeholder="Поиск товаров">
 
@@ -30,4 +61,5 @@
 
     <script type="module" src="js/main.js"></script>
 </body>
+
 </html>
